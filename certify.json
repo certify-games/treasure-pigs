@@ -1,0 +1,30 @@
+{
+  "$schema": "https://certify.games/schema/game@1.json",
+  "contract": "certify.games/game@1",
+  "install": "npm ci",
+  "files": {
+    "critical": ["engine/", "client/", "server/"],
+    "non_critical": { "README.md": "Documentation", ".gitignore": "Git's own settings", "test/": "Checks of the maths, not part of the game" }
+  },
+  "clients": {
+    "main": {
+      "build": "npm run build",
+      "static": { "dir": "client/dist", "port": 4173 },
+      "open": "http://localhost:4173/?jurisdiction={market.code}&api=http://localhost:8337/api",
+      "server": {
+        "services": [{ "name": "rgs", "start": "npm start", "port": 8337, "ready": "/health" }],
+        "engine": "engine"
+      },
+      "rng": { "source": "repo", "path": "engine/rng.mjs" },
+      "markets": { "UKGC": {}, "MGA": {}, "US-NJ": {}, "US-PA": {} },
+      "hooks": { "ready": "window.__certify && window.__certify.ready" },
+      "features": { "bonus": true, "jackpot": true, "collection": true, "persistence": true, "respin": false, "pick": false, "feature_stake": false, "gamble": false, "skill": false },
+      "force": {
+        "env": { "FORCE_TOOL": "1" },
+        "query": "tilt=1",
+        "menu": { "click": "TEST" },
+        "scenarios": { "bonus": { "click": "Ruby bonus" }, "jackpot": { "click": "Jackpot" } }
+      }
+    }
+  }
+}

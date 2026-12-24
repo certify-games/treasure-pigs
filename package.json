@@ -1,0 +1,13 @@
+{
+  "name": "treasure-pigs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Treasure Pigs: a fictional slot game for certify.games demos. No real money.",
+  "type": "module",
+  "scripts": {
+    "build": "node client/build.mjs",
+    "start": "node server/server.mjs",
+    "start:test-menu": "node server/server.mjs --test-menu"
+  },
+  "engines": { "node": ">=22.12" }
+}

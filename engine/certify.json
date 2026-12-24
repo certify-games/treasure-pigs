@@ -1,0 +1,16 @@
+{
+  "schema": "certify.games/engine@1",
+  "game": "Treasure Pigs",
+  "version": "1.0.0",
+  "language": "javascript",
+  "entry": "engine.mjs",
+  "factory": "createEngine",
+  "stake": 100,
+  "declared": {
+    "rtp": 0.96,
+    "hit_frequency": 0.4589,
+    "max_win_x": 10000,
+    "bonus": { "frequency": 0.01121, "rtp": 0.2248, "average_spins": 10.038 }
+  },
+  "reels": { "file": "reels.json", "set": "base", "rows": 3 }
+}

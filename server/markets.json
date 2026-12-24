@@ -1,0 +1,6 @@
+{
+  "UKGC": { "currency": "GBP", "autoSpins": [], "minCycleMs": 2600, "help": "National Gambling Helpline: 0808 8020 133" },
+  "MGA": { "currency": "EUR", "autoSpins": [10, 25, 50, 100], "minCycleMs": 2600, "help": "Support in Malta: rgf.org.mt" },
+  "US-NJ": { "currency": "USD", "autoSpins": [10, 25, 50], "minCycleMs": 2600, "help": "Gambling problem? Call 1-800-GAMBLER" },
+  "US-PA": { "currency": "USD", "autoSpins": [10, 25, 50], "minCycleMs": 2600, "help": "Gambling problem? Call 1-800-GAMBLER" }
+}
