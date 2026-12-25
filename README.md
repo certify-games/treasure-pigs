@@ -20,7 +20,7 @@ Nothing needs installing or building first. `PORT` changes the port.
 |---|---|
 | `jurisdiction=` | `UKGC`, `MGA`, `US-NJ` or `US-PA`. Sets the currency and auto-spin, which Great Britain doesn't have. |
 | `api=` | The game server, if it isn't at the same address |
-| `tilt=1` | The test menu, if the server was started with it. The player then has a jackpot pool of their own. |
+| `tilt=1` | The force tool in the game. Server must also be run in force mode |
 | `faults=` | Things done wrong on purpose, separated by commas: `auto_spin`, `fast_spins`, `small_wins`, `no_clock`, `no_rtp`, `wrong_line`, `balance`, `cut_off` |
 
 ## Tests
